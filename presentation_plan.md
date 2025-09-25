@@ -13,7 +13,6 @@ For this documentation, we need to assume that:
 - Most users integrate via REST APIs and SDKs (Node.js, Python, Go, and JavaScript frameworks with Next.js being the primary React framework)
 - Common use cases: web apps, mobile backends, and microservices
 
-
 ## Documentation Strategy
 The following strategies will guide the documentation. After a series of tests on the API, reviewing existing guides, and testing the product itself, we will create content that aligns with developer needs.
 
@@ -63,8 +62,8 @@ The following strategies will guide the documentation. After a series of tests o
 - Node.js SDK (isomorphic, works with Next.js server and client)
 - Python SDK
 - Go SDK
+- Mobile SDKs (React Native, Swift, Kotlin)
 - CLI Tools
-
 
 #### Resources
 - Error Codes
