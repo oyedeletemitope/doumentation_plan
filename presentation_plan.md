@@ -35,7 +35,6 @@ The following strategies will guide the documentation. After a series of tests o
 - Review existing documentation, support articles, and FAQs
 - Identify gaps in current developer experience
 - Analyze competitor documentation (Auth0, Firebase Auth, Okta)
-- **Evaluate Next.js-specific auth solutions (NextAuth.js, Clerk, Supabase Auth)**
 
 ### Phase 2: Information Architecture (Week 3-4)
 **Documentation Structure**
